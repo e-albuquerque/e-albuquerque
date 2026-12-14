@@ -12,6 +12,8 @@ My research focuses on **Computational Solid Mechanics**, particularly:
 - **Composite and Anisotropic Materials**
 - **Fracture Mechanics, Contact Mechanics, and Fretting Fatigue**
 - **Elastoplasticity and Thermoelasticity**
+- **Mechanics of Adhesion and Adhesives**
+- **Linear and Nonlinear Plates and Shells**
 - **High-Performance & Parallel Scientific Computing**
 
 ### 🎓 Teaching & Mentoring
